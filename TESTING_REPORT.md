@@ -1,4 +1,4 @@
-# SmartSupport AI — Functional Testing Report
+# SmartSupport AI - Functional Testing Report
 
 ## 1. Test Overview
 
