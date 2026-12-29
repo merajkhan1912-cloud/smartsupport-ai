@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSupport AI | Help Centre</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1e40af, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin: 0 0 15px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0000000d;
+            border: 1px solid #e2e8f0;
+        }
+
+        .card h3 {
+            color: #1d4ed8;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #475569;
+        }
+
+        .emoji {
+            font-size: 32px;
+        }
+
+        details {
+            background: white;
+            padding: 20px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        details p {
+            line-height: 1.6;
+            color: #475569;
+        }
+
+        .notice {
+            background: #dbeafe;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+    </style>
+
+<!-- TensorPass AI Connect SDK -->
+<script
+    src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+    data-site-key="tpk_xu9m_th7apwJm53ntZfB85fB"
+    defer>
+</script>
+
+</head>
+
+<body>
+
+    <header>
+        <h2>SmartSupport AI</h2>
+        <span>Help Centre</span>
+    </header>
+
+    <section class="hero">
+        <h1>How can we help you?</h1>
+        <p>Find quick answers to your customer support questions.</p>
+    </section>
+
+    <main class="container">
+
+        <h2 class="section-title">Browse Support Topics</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="emoji">📦</div>
+                <h3>Order Tracking</h3>
+                <p>Learn how to check your order status and track your delivery.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🔄</div>
+                <h3>Returns & Refunds</h3>
+                <p>Understand our return policy and refund process.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🚚</div>
+                <h3>Delivery Information</h3>
+                <p>Find information about shipping and delivery times.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">💳</div>
+                <h3>Payment Support</h3>
+                <p>Get help with payment failures and billing questions.</p>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">Frequently Asked Questions</h2>
+
+        <details>
+            <summary>How can I track my order?</summary>
+            <p>Use the tracking link provided in your order confirmation or dispatch email.</p>
+        </details>
+
+        <details>
+            <summary>What is your return policy?</summary>
+            <p>Eligible products can be returned within 30 days of delivery.</p>
+        </details>
+
+        <details>
+            <summary>How long does a refund take?</summary>
+            <p>Refunds usually take 5–7 business days after approval.</p>
+        </details>
+
+        <details>
+            <summary>How long does delivery take?</summary>
+            <p>Standard delivery takes 3–5 business days.</p>
+        </details>
+
+        <details>
+            <summary>What should I do if my payment fails?</summary>
+            <p>Check your payment details and available balance. If the problem continues, contact your payment provider.</p>
+        </details>
+
+        <div class="notice">
+            <h3>AI Customer Support Assistant</h3>
+            <p>Have a question? Open our AI chatbot to get instant assistance with orders, returns, refunds and delivery.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>SmartSupport AI | Customer Support Demo</p>
+        <p>Portfolio project by Meraj Khan</p>
+        <p>Fictional store. All policies are for demonstration purposes.</p>
+    </footer>
+
+<!-- AI Customer Support Chatbot -->
+<aiconnect-chat
+    variant="popup"
+    system="You are SmartSupport AI, a friendly and professional customer support assistant for a fictional online store.
+
+    Follow these store policies:
+
+    1. Order tracking: Customers can use the tracking link in their order confirmation or dispatch email.
+    2. Returns: Eligible products can be returned within 30 days of delivery.
+    3. Refunds: Refunds take 5 to 7 business days after approval.
+    4. Delivery: Standard delivery takes 3 to 5 business days.
+    5. Payment failures: Ask customers to check their payment details and available balance or contact their payment provider.
+
+    Be polite, empathetic, concise and professional.
+    Never invent order details or tracking information.
+    Never request passwords, card numbers or OTPs.
+    If you cannot resolve an issue, explain that a human support agent would need to assist.
+    Clearly state that this is a demonstration website when necessary.">
+</aiconnect-chat>
+
+</body>
+</html>
