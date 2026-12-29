@@ -1,4 +1,4 @@
-# TensorPass AI Connect — Customer Troubleshooting Guide
+# TensorPass AI Connect - Customer Troubleshooting Guide
 
 ## Introduction
 
